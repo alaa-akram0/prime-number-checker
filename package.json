@@ -1,0 +1,13 @@
+{
+  "name": "prime-checker",
+  "version": "1.0.0",
+  "description": "An npm module to check whether a number is prime",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["prime", "number", "checker"],
+  "author": "Alaa Akram",
+  "license": "MIT",
+  "type": "commonjs"
+}
